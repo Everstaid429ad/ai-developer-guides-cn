@@ -7,10 +7,12 @@
 | 日期 | 主题 |
 | --- | --- |
 | 2026-12-22 | [国内 GPT 充值与订阅指南：程序员如何选套餐、核对额度、控制成本与保障账号安全](gpt-subscription-guide-2026.md) |
+| 2026-12-22 | [Codex 编程实战：从 GitHub 仓库到代码审查与自动化测试](codex-github-workflow-2026.md) |
 
 ## 示例工具
 
 - [AI 月度预算计算器](ai_budget.py)：Python 标准库即可运行，无需密钥、无网络请求。
+- [配置解析代码](config_port.py) 和 [单元测试](test_config_port.py)：用于 Codex 编程实战文章。
 
 ## 关于本资料库
 

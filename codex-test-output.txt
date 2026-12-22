@@ -1,0 +1,11 @@
+test_boundaries (test_config_port.ParsePortTests.test_boundaries) ... ok
+test_invalid_format (test_config_port.ParsePortTests.test_invalid_format) ... ok
+test_invalid_range (test_config_port.ParsePortTests.test_invalid_range) ... ok
+test_non_string (test_config_port.ParsePortTests.test_non_string) ... ok
+test_typical_port (test_config_port.ParsePortTests.test_typical_port) ... ok
+test_whitespace (test_config_port.ParsePortTests.test_whitespace) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.000s
+
+OK
